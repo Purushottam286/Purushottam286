@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,45:172554,100:0891B2&text=PURUSHOTTAM%20NIMJE&fontColor=E6F7FF&fontSize=42&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20AI%20%7C%20Automation&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Animated blue technology header" />
 
 <a href="https://github.com/Purushottam286">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+reliable+cloud+infrastructure;Automating+the+boring+ stuff;Exploring+Generative+AI+and+LLMs;Learning.+Building.+Evolving." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+reliable+cloud+infrastructure;Automating+the+boring+stuff;Exploring+Generative+AI+and+LLMs;Learning.+Building.+Evolving." alt="Animated introduction" />
 </a>
 
 <p>
