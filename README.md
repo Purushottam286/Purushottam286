@@ -19,7 +19,7 @@
 
 ---
 
-## `whoami` · A little about me
+## `Whoami` · A little about me
 
 I'm **Purushottam Nimje**, a Computer Engineering graduate from India, currently working as a **Desktop Support Engineer**. My day-to-day experience includes supporting end-user systems and working around IT infrastructure, Linux/Windows environments, networking, classroom technology and troubleshooting.
 
