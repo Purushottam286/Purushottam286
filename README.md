@@ -13,7 +13,7 @@
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Purushottam286-111827?style=flat&logo=github)](https://github.com/Purushottam286)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/purushottam-nimje)
 
 </div>
 
